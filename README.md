@@ -2,6 +2,12 @@
 
 StoreRate is a role-based store rating platform built with React, Express.js, and PostgreSQL (Supabase). The application allows users to browse stores and submit ratings, store owners to monitor customer feedback, and administrators to manage users and stores through a centralized dashboard.
 
+## Live Demo
+
+Frontend: store-rate-llj75xw5a-suraj-shirke.vercel.app
+
+Backend API: https://store-rate-ps6d.onrender.com/api/health
+
 ## Tech Stack
 
 ### Frontend
